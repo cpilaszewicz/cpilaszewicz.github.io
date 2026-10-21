@@ -1,16 +1,8 @@
 # October 2026
 
-[//]: # (![September tomatoes]&#40;static/images/garden/2026-09-tomatoes.jpg&#41;)
+![October update](static/assets/img/garden/2026-10.jpeg)
 
-[//]: # (🌱 **Growing:** tomatoes, basil, rosemary)
-
-[//]: # ()
-[//]: # (🍅 **Highlight:** The first tomatoes finally ripened.)
-
-[//]: # ()
-[//]: # (🌿 **Experiment:** Trying to grow rocket from seed.)
-
----
+The pathway is done. Flower beds are ready for the winter. I still need to plant tulip bulbs for next spring.
 
 # September 2026
 
